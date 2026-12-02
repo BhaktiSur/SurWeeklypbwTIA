@@ -6,7 +6,14 @@
 <class class="container mt-5">
     <h3>Data Mahasiswa</h3>
 
-    <button type="button" class="btn btn-success">Tambah Data</button>
+    <a href="/tambahmahasiswa" type="button" class="btn btn-success" mt-4>
+        Tambah Data
+    </a>
+    @if (session('success'))
+    <div class="alert alert-success role=" alert">
+        {{ session('success') }}
+    </div>
+    @endif
 
     <table class="table table-bordered table-striped">
         <thead class="table-dark">

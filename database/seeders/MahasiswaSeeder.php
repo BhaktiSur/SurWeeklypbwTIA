@@ -11,6 +11,7 @@ class MahasiswaSeeder extends Seeder
 
     public function run(): void
     {
+        //query builder
         DB::table('mahasiswas')->insert([
             [
                 'nama' => 'Surya Bhakti',
