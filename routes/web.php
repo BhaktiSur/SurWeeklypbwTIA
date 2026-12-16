@@ -29,6 +29,16 @@ Route::get('/contact', function () {
 Route::get('/berita', [BeritaController::class, 'tampilberita']);
 Route::get('/berita/{slug}', [BeritaController::class, 'tampilberitatunggal']);
 
+/// retrieve data mahasiswa
 Route::get('/mahasiswa', [MahasiswaController::class, 'index'])->name('mahasiswa');
+
+/// create data mahasiswa
 Route::get('/tambahmahasiswa', [MahasiswaController::class, 'tambahmahasiswa'])->name('tambahmahasiswa');
 Route::post('/insertmahasiswa', [MahasiswaController::class, 'insertmahasiswa'])->name('insertmahasiswa');
+
+/// update data mahasiswa
+Route::get('/tampildata/{id}', [MahasiswaController::class, 'getmahasiswa'])->name('editmahasiswa');
+Route::post('/editmahasiswa/{id}', [MahasiswaController::class, 'editmahasiswa'])->name('editmahasiswa');
+
+//delete data mahasiswa
+Route::get('/deletedata/{id}', [MahasiswaController::class, 'deletedata'])->name('deletedata');
